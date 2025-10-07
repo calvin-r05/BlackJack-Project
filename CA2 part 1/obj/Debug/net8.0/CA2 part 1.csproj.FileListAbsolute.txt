@@ -1,0 +1,15 @@
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\bin\Debug\net8.0\CA2 part 1.exe
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\bin\Debug\net8.0\CA2 part 1.deps.json
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\bin\Debug\net8.0\CA2 part 1.runtimeconfig.json
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\bin\Debug\net8.0\CA2 part 1.dll
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\bin\Debug\net8.0\CA2 part 1.pdb
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.AssemblyInfoInputs.cache
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.AssemblyInfo.cs
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.csproj.CoreCompileInputs.cache
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.sourcelink.json
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.dll
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\refint\CA2 part 1.dll
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.pdb
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\CA2 part 1.genruntimeconfig.cache
+C:\Users\CalvinRegan-STUDENT\OneDrive - Atlantic TU\Documents\coding intro solutions projects\Year 2\CA2 part 1\CA2 part 1\obj\Debug\net8.0\ref\CA2 part 1.dll
